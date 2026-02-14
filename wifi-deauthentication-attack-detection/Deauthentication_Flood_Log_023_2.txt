@@ -1,0 +1,31 @@
+<13>1 2024-10-27T18:15:42+00:00 Huawei WirelessIPS - - -
+  EventTime=2024-10-27 18:15:42
+  Severity=Critical
+  EventType=WirelessAttack
+  EventID=5003
+  EventName="Deauthentication Broadcast Flood Detected"
+  AttackerMacAddress=BE-EF-CA-FE-00-01
+  APMacAddress=99-AA-BB-CC-DD-EE
+  APName="WIPS-AP2-Floor2"
+  SSID="Cyber-ED"
+  Channel=11
+  DeauthReasonCode=3 (Deauthenticated because sending STA is leaving (has left) IBSS or ESS)
+  PacketCount=500
+  TimeInterval=5 (seconds)
+  TargetType=Broadcast (Targeted all clients)
+  FirstSeenTime=2024-10-27 18:15:37
+  LastSeenTime=2024-10-27 18:15:42
+  DetectedByAPMacAddress=99-AA-BB-CC-DD-EE
+  DetectedByAPName="WIPS-AP2-Floor2"
+  ConfidenceLevel=High
+  ActionTaken=Attacker MAC Blacklisted for 600 seconds.  Deauth packets dropped.
+  Description="A deauthentication broadcast flood attack has been detected from MAC address BE-EF-CA-FE-00-01 targeting all clients on the CorporateNetwork. 
+The access point has received 500 deauthentication packets in the last 5 seconds with a broadcast destination address."
+  AttackSource="Wireless Client"
+  AttackCategory="Denial of Service"
+  AttackImpact="Severe disruption of wireless service for all clients on the affected network, network instability, potential for data loss."
+  Recommendation="Immediately investigate the client with MAC address BE-EF-CA-FE-00-01. Verify the security of the access point. 
+Consider permanently blacklisting the attacker MAC address and implementing stricter access control policies."
+  VLANID=10
+  AttackerIPAddress=192.168.1.200 (Conditional - If the attacker is associated)
+  BroadcastDestinationAddress=FF-FF-FF-FF-FF-FF (Implicit Confirmation)

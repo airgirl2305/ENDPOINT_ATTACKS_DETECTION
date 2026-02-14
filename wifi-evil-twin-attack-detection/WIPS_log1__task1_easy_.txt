@@ -1,0 +1,24 @@
+<13>1 2024-10-27T14:35:22+00:00 Huawei WirelessIPS - - -
+  EventTime=2024-10-27 14:35:22
+  Severity=Major
+  EventType=WirelessAttack
+  EventID=3001
+  EventName="Rogue AP Detected"
+  APMacAddress=00-11-22-33-44-66
+  APName="WIPS-AP1-Floor3"
+  SSID=«CyberED»
+  Channel=6
+  SecurityMode="OPEN"
+  SignalStrength=-50dBm
+  FirstSeenTime=2024-10-27 14:30:15
+  LastSeenTime=2024-10-27 14:35:22
+  DetectedByAPMacAddress=AA-BB-CC-DD-EE-FF
+  DetectedByAPName=WIPS-AP1-Floor3
+  ConfidenceLevel=High
+  ActionTaken=None
+  Description="A rogue access point with SSID 'CyberED' has been detected operating on channel 6.  Security mode is WPA2-PSK.  Considered rogue because its MAC address is not on the trusted list."
+  AttackSource="Rogue AP"
+  AttackCategory="Rogue Device Detection"
+  AttackImpact="Potential Man-in-the-Middle attack, data theft, or unauthorized network access."
+  Recommendation="Investigate the identified access point. If unauthorized, locate and remove it from the premises. Add authorized access points to the trusted AP list."
+

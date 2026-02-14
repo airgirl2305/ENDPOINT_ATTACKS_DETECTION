@@ -1,0 +1,29 @@
+<13>1 2024-10-27T15:22:10+00:00 Huawei WirelessIPS - - -
+  EventTime=2024-10-27 15:22:10
+  Severity=Major
+  EventType=WirelessAttack
+  EventID=4002
+  EventName="MAC Address Spoofing Detected"
+  SpoofedMacAddress=CC-DD-EE-FF-11-22
+  OriginalMacAddress=AA-BB-CC-DD-EE-FF
+  ClientIPAddress=192.168.1.150
+  APMacAddress=12-34-56-78-90-AB
+  APName="WIPS-AP-Floor1"
+  SSID="Cyber-ED"
+  Channel=11
+  AuthenticationMethod="802.1X"
+  AssociationTime=2024-10-27 15:18:35
+  LastActivityTime=2024-10-27 15:22:08
+  DetectedByAPMacAddress=12-34-56-78-90-AB
+  DetectedByAPName="WIPS-AP-Floor1"
+  ConfidenceLevel=High
+  ActionTaken=Client Deauthentication
+  Description="A client with MAC address CC-DD-EE-FF is suspected of spoofing the MAC address of AA-BB-CC-DD-EE-FF on the CorporateNetwork.  The client is connected via 802.1X authentication."
+  AttackSource="Wireless Client"
+  AttackCategory="MAC Address Spoofing"
+  AttackImpact="Potential unauthorized access to network resources, identity theft, and evasion of access control lists."
+  Recommendation="Investigate the client with MAC address CC-DD-EE-FF. Verify the identity of the client with MAC address AA-BB-CC-DD-EE-FF.  Review access control lists and authentication policies."
+  VLANID=10
+  UserName="John.Doe"  (Conditional - If available from RADIUS/Authentication)
+  DeviceType="Laptop" (Conditional - If available via DHCP fingerprinting)
+
